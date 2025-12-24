@@ -1,0 +1,182 @@
+@import url('https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+body {
+    margin: 0;
+    font-family: "Open Sans";
+    font-size: 1rem;
+    color: #23272A;
+    background-color: #F9F9F9;
+    display: grid;
+    grid-template-rows: auto auto auto auto auto 140px;
+    grid-template-areas: "header" "section_1" "section_2" "section_3" "section_4" "logo";
+}
+
+h1 {
+    font-family: "Luckiest Guy";
+    font-size: 2rem;
+    margin-block: 0;
+}
+
+h2 {
+    margin-block: 0;
+    margin: 27px 0;
+    font-size: 1.5rem;
+}
+
+p {
+    margin-block: 0;
+}
+
+header {
+    grid-area: header;
+    padding: 69.5px 24px 69.5px 24px;
+    background-image: url("/assets/image/header.png");
+    background-size: cover;
+    display: grid;
+    color: white;
+}
+
+header p{
+    margin: 24px 0 8px 0;
+}
+
+div {
+    display: grid;
+}
+
+button {
+    font-family: "Open Sans";
+    font-size: 1rem;
+    margin-top: 16px;
+    height: 54px;
+    border-radius: 27px;
+}
+
+.baixar {
+    background-color: white;
+    color: #23272A;
+    border-color: white;
+}
+
+.abra {
+    background-color: #23272A;
+    color: white;
+    border-color: #23272A;
+}
+
+section {
+    padding: 40px 24px;
+    display: grid;
+}
+
+section img {
+    margin: auto;
+    max-width: 100%;
+}
+
+.section_1 {
+    grid-area: section_1;
+}
+
+.section_2 {
+    grid-area: section_2;
+    background-color: #F6F6F6;
+}
+
+.section_3 {
+    grid-area: section_3;
+}
+
+.section_4 {
+    grid-area: section_4;
+    background-color: #F6F6F6;
+}
+
+.section_4 p {
+    margin: 24px 0;
+}
+
+.logo {
+    grid-area: logo;
+    background-color: #23272A;
+}
+
+@media screen and (min-width: 700px) {
+
+p {
+    text-align: center;
+}
+
+h1 {
+    font-size: 3.5rem;
+}
+
+h2 {
+    margin-block: 0;
+    margin: 27px 0;
+    font-size: 2.5rem;
+}
+
+header {
+    padding: 69.5px 261px 69.5px 261px;
+    background-image: url("/assets/image/header_large.png");
+    background-size: cover;
+    place-items: center;
+}
+
+div {
+    display: flex
+}
+
+button {
+    height: 44px;
+    border-radius: 22px;
+}
+
+.baixar {
+    width: 205px;
+}
+
+.abra {
+    width: 281px;
+}
+
+.section_1, .section_2, .section_3 {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 24px;
+    align-items: center;
+}
+
+.section_1, .section_3 {
+    grid-template-columns: 1fr 342px;
+    grid-template-rows: auto auto;
+    grid-template-areas: "secimage texth2" "secimage textp";
+    column-gap: 16px;
+}
+
+.section_2 {
+    grid-template-columns: 342px 1fr;
+    grid-template-rows: auto auto;
+    grid-template-areas: "texth2 secimage" "textp secimage";
+    column-gap: 16px;
+}
+
+.section_4 {
+    display: grid;
+    place-items: center;
+}
+
+.secimage {
+    grid-area: secimage;
+}
+
+.texth2 {
+    grid-area: texth2;
+}
+
+.textp {
+    grid-area: textp;
+    text-align: left;
+}
+}
